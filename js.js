@@ -1,5 +1,6 @@
 const display = document.getElementById("result");
 function appendcharacter(char) {
+    
     if (display.value ==='0') {
         display.value = char;
     }else{
@@ -17,6 +18,9 @@ function deletlast() {
 }
 
 function calculator() {
+    if (!display.value) {
+        return;
+    }
 
     try {
         display.value =eval(display.value);
