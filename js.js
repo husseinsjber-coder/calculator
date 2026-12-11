@@ -18,9 +18,7 @@ function deletlast() {
 }
 
 function calculator() {
-    if (!display.value) {
-        return;
-    }
+    if (!display.value)  return;
 
     try {
         display.value =eval(display.value);
